@@ -13,6 +13,10 @@
 
 <br/>
 
+![Clay Breaker Gameplay](assets/clay_breaker.png)
+
+<br/>
+
 [<kbd> <br> ⬇️ Download Latest APK <br> </kbd>](https://github.com/EveningLantern/minimal_games/releases/download/v1.0.0/clay_breaker.apk)
 *(Note: Be sure to update this link with your actual GitHub Release URL once you publish)*
 
